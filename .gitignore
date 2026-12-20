@@ -1,0 +1,14 @@
+# Secretos, claves y configuracion local (NUNCA subir)
+*.key
+*.pem
+*.p12
+*.pfx
+*.env
+.env*
+*.db
+*.db-shm
+*.db-wal
+*.log
+*.tmp
+target/
+__pycache__/
